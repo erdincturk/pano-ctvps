@@ -13,9 +13,9 @@ and over time. It has three parts:
 ![The Pano-CTVPS pipeline](assets/pipeline.png)
 
 This repository holds the code of the article *Pano-CTVPS: A Three-Stage Pipeline for Panoramic Video Panoptic
-Segmentation* (Türk, Erdinç and Danışman, Taner; IEEE Access, under review). It contains no Waymo data, no predictions,
-no caches and no trained weights. The cached outputs of the deployed system, the linker adapter and the scored
-benchmark submissions will be published on Zenodo after acceptance.
+Segmentation* (Türk, Erdinç and Danışman, Taner; manuscript). It contains no Waymo data, no predictions,
+no caches and no trained weights. The predictions and intermediate outputs of the deployed system will be shared in
+APERTA, the open archive of TÜBİTAK, after acceptance, as far as the Waymo license permits.
 
 ## Results
 
@@ -208,12 +208,10 @@ Long runs can be split by scene (`--scenes`, one folder per scene) and merged wi
 If you use this code, please cite the article and the dataset:
 
 ```bibtex
-@article{turk2026panoctvps,
-  author  = {Türk, Erdinç and Danışman, Taner},
-  title   = {{Pano-CTVPS}: A Three-Stage Pipeline for Panoramic Video Panoptic Segmentation},
-  journal = {IEEE Access},
-  year    = {2026},
-  note    = {under review}
+@misc{turk2026panoctvps,
+  author = {Türk, Erdinç and Danışman, Taner},
+  title  = {{Pano-CTVPS}: A Three-Stage Pipeline for Panoramic Video Panoptic Segmentation},
+  note   = {Manuscript}
 }
 
 @misc{waymo_open_dataset,

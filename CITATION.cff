@@ -14,7 +14,7 @@ authors:
     given-names: "Taner"
     affiliation: "Akdeniz University"
 preferred-citation:
-  type: article
+  type: unpublished
   title: "Pano-CTVPS: A Three-Stage Pipeline for Panoramic Video Panoptic Segmentation"
   authors:
     - family-names: "Türk"
@@ -23,7 +23,5 @@ preferred-citation:
     - family-names: "Danışman"
       given-names: "Taner"
       affiliation: "Akdeniz University"
-  journal: "IEEE Access"
-  year: 2026
   # volume, pages and DOI are added on publication
-  notes: "Under review."
+  notes: "Manuscript."
